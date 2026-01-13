@@ -14,7 +14,7 @@ export default function RootLayout() {
     <QueryClientProvider client={queryClient}>
       <Stack screenOptions={{ headerShown: false }} >
         <Stack.Screen name="index" options={{ headerShown: false }} />
-        <Stack.Screen name="movie/[id]" options={{ title: 'Movie Details', headerShown: true}} />
+        <Stack.Screen name="movie/[id]" options={{ headerShown: false }} />
       </Stack>
     </QueryClientProvider>
     
